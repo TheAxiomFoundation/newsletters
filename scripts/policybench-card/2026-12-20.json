@@ -1,0 +1,18 @@
+{
+  "title": "PolicyBench: how well do models compute benefits?",
+  "sub1": "Weighted accuracy, United States &middot; 60 models, 100 households, no tools",
+  "sub2": "Top 10 &middot; snapshot 2026-12-20",
+  "foot": "policybench.org &middot; a benchmark from the Axiom Foundation and PolicyEngine",
+  "rows": [
+    {"name": "Google Gemini Helium", "score": 98.343},
+    {"name": "OpenAI GPT-6 Sol", "score": 98.182},
+    {"name": "Google Gemini Hydrogen", "score": 98.176},
+    {"name": "OpenAI GPT-6.2 Astra", "score": 97.975},
+    {"name": "OpenAI GPT-6.3 Astra", "score": 97.901},
+    {"name": "OpenAI GPT-6.2 Sol", "score": 97.555},
+    {"name": "Anthropic Claude Opus 5.5", "score": 97.344},
+    {"name": "Anthropic Claude Fable 5.2", "score": 96.883},
+    {"name": "OpenAI GPT-6.1 Terra", "score": 96.575},
+    {"name": "Anthropic Claude Sonnet 5.5", "score": 96.539}
+  ]
+}
